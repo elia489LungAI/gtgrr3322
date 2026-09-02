@@ -1,8 +1,8 @@
 const mineflayer = require('mineflayer');
 
 const bot = mineflayer.createBot({
-  host: 'friends74.aternos.me',
-  port: 47794,
+  host: 'Draconkraft.aternos.me',
+  port: 60802,
   username: 'bot'
 });
 
